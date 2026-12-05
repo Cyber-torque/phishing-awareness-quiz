@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness Quiz</title>
+    <link rel="stylesheet" href="style.css"
+</head>
+<body>
+    <main class="card">
+        <h1>Phishing Awareness Quiz</h1>
+
+        <!-- Quiz screen -->
+         <section id="quiz">
+            <p id="progress"></p>
+            <div class="message">
+                <p class="meta"><strong>From:</strong><span id="from"></span></p>
+                <p class="meta"><strong>Subject:</strong><span id="subject"></span></p>
+                <hr>
+                <p id="body"></p>
+                <p class="meta"><strong>Link shows:</strong><span id="link"></span></p>
+            </div>
+
+            <div class="buttons">
+                <button id="btn-phish" class="danger">Phishing</button>
+                <button id="btn-legit" class="safe">Legit</button>
+            </div>
+
+
+            <div id="result" class="hidden">
+                <p id="verdict"></p>
+                <p id="explanation"></p>
+                <button id="next">Next</button>
+            </div>
+         </section>
+
+
+         <!-- Final screen -->
+          <section id="final" class="hidden">
+            <h2>Quiz complete</h2>
+            <p id="score"></p>
+            <p id="rating"></p>
+            <button id="restart">Try again</button>
+          </section>
+
+
+    </main>
+        <script src="script.js"></script>
+</body>
+</html>
